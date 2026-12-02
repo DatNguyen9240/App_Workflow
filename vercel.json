@@ -4,9 +4,11 @@
   "rewrites": [
     {
       "source": "/workflow",
+      "destination": "/erp_workflow"
     },
     {
       "source": "/dev",
+      "destination": "/erp_workflow"
     }
   ],
   "headers": [
