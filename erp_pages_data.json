@@ -968,7 +968,7 @@
     "title_vi": "Lập đơn đặt hàng mua (Purchase Order - PO)",
     "dept": "采购课 Khoa Thu Mua (Bộ phận Mua sắm & Quản lý Nhà cung ứng (Procurement / 采购课))",
     "jump": "./VendorManage/OrderManage/",
-    "func": "Lập đơn đặt hàng mua sắm chính thức (Purchase Order - PO): Chuyển hóa từ đề nghị mua hàng PR sang đơn PO gửi nhà cung cấp, xác định rõ số lượng, đơn giá, ngày cam kết giao hàng về xưởng Chen Kai.",
+    "func": "Lập đơn đặt hàng mua sắm chính thức (Purchase Order - PO): Chuyển hóa từ đề nghị mua hàng PR sang đơn PO gửi nhà cung cấp, xác định rõ số lượng, đơn giá, ngày cam kết giao hàng về xưởng.",
     "sops": [
       "(采购)供应商平台操作手册20251215--中越文.pptx",
       "VCK采购建档及流程说明.pdf",
@@ -1055,7 +1055,7 @@
     "title_vi": "Bảng theo dõi tiến độ giao hàng đơn mua PO",
     "dept": "采购课 Khoa Thu Mua (Bộ phận Mua sắm & Quản lý Nhà cung ứng (Procurement / 采购课))",
     "jump": "./VendorManage/VendorListManage/",
-    "func": "Bảng theo dõi tiến độ giao hàng của đơn mua PO: Đối chiếu số lượng đã đặt, số lượng kho Chen Kai đã nhận, số lượng nhà cung ứng còn nợ thiếu.",
+    "func": "Bảng theo dõi tiến độ giao hàng của đơn mua PO: Đối chiếu số lượng đã đặt, số lượng kho đã nhận, số lượng nhà cung ứng còn nợ thiếu.",
     "sops": []
   },
   {
@@ -1634,7 +1634,7 @@
     "title_vi": "Phiếu nhận lại vật liệu thừa từ thầu phụ hoàn trả",
     "dept": "Bộ phận Kế hoạch & Quản lý Gia công ngoài (Outsourcing / 生管-计划课)",
     "jump": "./OutsourcingManage/ExternalEnterManage/",
-    "func": "Phiếu tiếp nhận lại phôi nguyên liệu mà xưởng gia công ngoài không dùng hết hoàn trả lại cho Chen Kai.",
+    "func": "Phiếu tiếp nhận lại phôi nguyên liệu mà xưởng gia công ngoài không dùng hết hoàn trả lại về kho.",
     "sops": [
       "委外管理（生管-仓库）订单-发料-收回操作流程.pdf"
     ]
@@ -1774,10 +1774,10 @@
     "module_vi": "Quản lý Gia công ngoài / Thầu phụ (Outsourcing)",
     "group": "委外管理明细",
     "title_zh": "委外存量表",
-    "title_vi": "Báo cáo theo dõi lượng vật tư Chen Kai đang lưu tại kho thầu phụ",
+    "title_vi": "Báo cáo theo dõi lượng vật tư đang lưu tại kho thầu phụ",
     "dept": "Bộ phận Kế hoạch & Quản lý Gia công ngoài (Outsourcing / 生管-计划课)",
     "jump": "./OutsourcingManage/OutsourcingInventory/",
-    "func": "Báo cáo theo dõi lượng vật tư và bán thành phẩm của Chen Kai đang nằm lưu giữ tại nhà xưởng của các đơn vị thầu phụ ngoài.",
+    "func": "Báo cáo theo dõi lượng vật tư và bán thành phẩm của nhà máy đang nằm lưu giữ tại nhà xưởng của các đơn vị thầu phụ ngoài.",
     "sops": []
   },
   {
@@ -3252,7 +3252,7 @@
     "title_vi": "Cổng tương tác hỏi giá & Nhà cung cấp báo giá trực tuyến",
     "dept": "Cổng tương tác Nhà cung cấp ngoài & Phòng Mua hàng (SRM)",
     "jump": "/SupProcurementPlatform/SupInquiryQuotation/",
-    "func": "Cổng thông tin chào giá trực tuyến: Nhà cung ứng truy cập vào hệ thống để nhập báo giá trực tiếp theo các thư hỏi giá từ phòng mua sắm Chen Kai.",
+    "func": "Cổng thông tin chào giá trực tuyến: Nhà cung ứng truy cập vào hệ thống để nhập báo giá trực tiếp theo các thư hỏi giá từ phòng mua sắm.",
     "sops": [
       "(采购)供应商平台操作手册20251215--中越文.pptx",
       "企助_供应商平台操作手册.pptx"
@@ -3282,7 +3282,7 @@
     "title_vi": "Cổng đối chiếu giao nhận hàng và xuất trả phế liệu NCC",
     "dept": "Cổng tương tác Nhà cung cấp ngoài & Phòng Mua hàng (SRM)",
     "jump": "/SupProcurementPlatform/SupDeliveryDetailManage/",
-    "func": "Bảng đối chiếu giao nhận hàng và trả vật tư thừa giữa Chen Kai và nhà cung cấp.",
+    "func": "Bảng đối chiếu giao nhận hàng và trả vật tư thừa với nhà cung cấp.",
     "sops": [
       "(采购)供应商平台操作手册20251215--中越文.pptx",
       "(已翻译完成）VCK振凯表单格式20230614/品质/品质异常联络单（供应商）A4（210X297mm）.xlsx"

@@ -9,6 +9,10 @@
     {
       "source": "/workflow",
       "destination": "/erp_workflow.html"
+    },
+    {
+      "source": "/dev",
+      "destination": "/erp_workflow.html"
     }
   ],
   "headers": [
